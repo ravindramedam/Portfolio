@@ -235,7 +235,7 @@ const bigProjects = {
   //subtitle: "SOME STARTUPS AND COMPANIES THAT I HELPED TO CREATE THEIR TECH",
   projects: [
     {
-      image: require("./assets/images/fb1.png"),
+      image: require("./assets/images/fb_.png"),
       projectName: "Fashion Book",
       projectDesc:
         "Developed a full-stack e-commerce web application that enables users to browse fashion products, manage shopping activities, and experience a seamless online shopping experience.",
@@ -285,7 +285,7 @@ const certificationSection = {
       title: "AWS Academy Graduate — Cloud Foundations",
       subtitle:
         "Completed AWS Academy Cloud Foundations certificate covering AWS core services, cloud architecture, security, and pricing.",
-      image: require("./assets/images/awsCloudFoundations.png"),
+      image: require("./assets/images/awsCloudFoundations.jpg"),
       imageAlt: "AWS Academy Cloud Foundations Badge",
       footerLink: [
         {
