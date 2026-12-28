@@ -51,10 +51,12 @@ const skillsSection = {
     emoji(
       "⚡ Develop RESTful APIs and backend services using Python, FastAPI, and Node.js."
     ),
-    emoji("⚡  Work with tools like Docker, Git, Jenkins, and CI/CD pipelines to streamline development workflows."),
+    emoji(
+      "⚡  Work with tools like Docker, Git, Jenkins, and CI/CD pipelines to streamline development workflows."
+    ),
     emoji(
       "⚡ Solve complex problems using Data Structures and Algorithms and continuously explore new technologies."
-    ) 
+    )
   ],
 
   /* Make Sure to include correct Font Awesome Classname to view your icon
@@ -123,7 +125,6 @@ https://fontawesome.com/icons?d=gallery */
 
 // Education Section
 
-
 const educationInfo = {
   display: true,
   schools: [
@@ -163,7 +164,6 @@ const educationInfo = {
     }
   ]
 };
-
 
 // Your top 3 proficient stacks/tech experience
 
@@ -235,25 +235,66 @@ const bigProjects = {
   //subtitle: "SOME STARTUPS AND COMPANIES THAT I HELPED TO CREATE THEIR TECH",
   projects: [
     {
-      image: require("./assets/images/saayaHealthLogo.webp"),
-      projectName: "Saayahealth",
-      projectDesc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
-      footerLink: [
-        {
-          name: "Visit Website",
-          url: "http://saayahealth.com/"
-        }
-        //  you can add extra buttons here.
-      ]
-    },
-    {
       image: require("./assets/images/fb1.png"),
       projectName: "Fashion Book",
-      projectDesc: "Developed a full-stack e-commerce web application that enables users to browse fashion products, manage shopping activities, and experience a seamless online shopping experience.",
+      projectDesc:
+        "Developed a full-stack e-commerce web application that enables users to browse fashion products, manage shopping activities, and experience a seamless online shopping experience.",
       footerLink: [
         {
           name: "Visit Website",
           url: "https://fashionbook-ecommerce.vercel.app/"
+        }
+      ]
+    },
+    {
+      image: require("./assets/images/trippy.jpg"),
+      projectName: "Trippy",
+      projectDesc:
+        "A travel website where users can explore favourite destinations and start planning their next trip.",
+      footerLink: [
+        {
+          name: "Visit Website",
+          url: "https://trippy0101.netlify.app/"
+        }
+      ]
+    },
+    {
+      image: require("./assets/images/weatherApp.jpg"),
+      projectName: "Weather App",
+      projectDesc:
+        "A weather web application that lets users search for a city and view its current conditions, including feels-like temperature, humidity, and wind speed.",
+      footerLink: [
+        {
+          name: "Visit Website",
+          url: "https://weatherapp-00c.netlify.app/"
+        }
+      ]
+    }
+  ],
+  display: true // Set false to hide this section, defaults to true
+};
+
+// Certification Section
+
+const certificationSection = {
+  title: emoji("Certifications 📜 "),
+  subtitle: "Courses and certifications I have completed",
+
+  certificationsCards: [
+    {
+      title: "AWS Academy Graduate — Cloud Foundations",
+      subtitle:
+        "Completed AWS Academy Cloud Foundations certificate covering AWS core services, cloud architecture, security, and pricing.",
+      image: require("./assets/images/awsCloudFoundations.png"),
+      imageAlt: "AWS Academy Cloud Foundations Badge",
+      footerLink: [
+        {
+          name: "Verify on Credly",
+          url: "https://www.credly.com/go/wZtnQbAI"
+        },
+        {
+          name: "View Certificate (PDF)",
+          url: "/AWS_CLOUD_FOUNDATIONS.pdf"
         }
       ]
     }
@@ -262,12 +303,10 @@ const bigProjects = {
 };
 
 // Achievement Section
-// Include certificates, talks etc
 
 const achievementSection = {
-  title: emoji("Achievements And Certifications 🏆 "),
-  subtitle:
-    "Achievements, Certifications, Award Letters and Some Cool Stuff that I have done !",
+  title: emoji("Achievements 🏆 "),
+  subtitle: "My ranks and scores in engineering entrance exams",
 
   achievementsCards: [
     {
@@ -391,6 +430,7 @@ export {
   workExperiences,
   openSource,
   bigProjects,
+  certificationSection,
   achievementSection,
   blogSection,
   talkSection,

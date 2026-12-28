@@ -10,6 +10,7 @@ import {
   openSource,
   blogSection,
   talkSection,
+  certificationSection,
   achievementSection,
   resumeSection
 } from "../../portfolio";
@@ -19,6 +20,7 @@ function Header() {
   const viewExperience = workExperiences.display;
   const viewOpenSource = openSource.display;
   const viewSkills = skillsSection.display;
+  const viewCertification = certificationSection.display;
   const viewAchievement = achievementSection.display;
   const viewBlog = blogSection.display;
   const viewTalks = talkSection.display;
@@ -54,6 +56,11 @@ function Header() {
           {viewOpenSource && (
             <li>
               <a href="#opensource">Open Source</a>
+            </li>
+          )}
+          {viewCertification && (
+            <li>
+              <a href="#certifications">Certifications</a>
             </li>
           )}
           {viewAchievement && (
