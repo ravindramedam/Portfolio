@@ -40,9 +40,10 @@
 
 .header li a {
   display: block;
-  padding: 15px 20px;
+  padding: 12px 14px;
   color: $textColor;
   text-decoration: none;
+  white-space: nowrap;
 }
 
 .header li a:hover,
@@ -160,23 +161,39 @@
 /* 48em = 768px */
 
 @media (min-width: 48em) {
-  .header li {
-    float: left;
-  }
   .header {
     display: flex;
     align-items: center;
     justify-content: space-between;
+    flex-wrap: nowrap;
+  }
+  .header .logo {
+    margin-top: 0;
+    white-space: nowrap;
   }
   .header .menu {
     max-height: none;
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
   }
   .header .menu-icon {
     display: none;
   }
 }
+@media (max-width: 1150px) and (min-width: 768px) {
+  .header {
+    font-size: 14px;
+  }
+  .header li a {
+    padding: 10px 10px;
+  }
+}
 @media (max-width: 960px) and (min-width: 768px) {
   .header {
     font-size: 12px;
+  }
+  .header li a {
+    padding: 8px 8px;
   }
 }
