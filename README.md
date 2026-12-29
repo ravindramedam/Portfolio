@@ -5,6 +5,7 @@ A clean, responsive personal developer portfolio built with React to showcase my
 🌐 **Live Site:** [https://portfolio-medam.netlify.app/](https://portfolio-medam.netlify.app/)
 
 ---
+<<<<<<< HEAD
 
 ## Sections
 
@@ -30,6 +31,33 @@ A clean, responsive personal developer portfolio built with React to showcase my
 
 ---
 
+=======
+
+## Portfolio Sections
+
+✔️ Summary and About Me\
+✔️ Skills\
+✔️ Proficiency\
+✔️ Education\
+✔️ Work Experience\
+✔️ Projects\
+✔️ Certifications\
+✔️ Achievements\
+✔️ Resume Download\
+✔️ Contact Me\
+✔️ Dark / Light Mode
+
+---
+
+## Tech Stack
+
+- **Frontend:** React, SCSS, Lottie Animations (`lottie-react`), Font Awesome
+- **Build & Tooling:** Create React App (`react-scripts`), Node.js, Prettier
+- **Hosting:** Netlify
+
+---
+
+>>>>>>> 0a0618754858e04156d920fab4cadae72ac24eed
 ## Running Locally
 
 ```bash
@@ -42,6 +70,7 @@ npm install
 
 # Start the development server
 npm start
+<<<<<<< HEAD
 ```
 
 The app runs at `http://localhost:3000`.
@@ -63,3 +92,5 @@ npm run build
 - Email: ravindramedam321@gmail.com
 
 ---
+=======
+>>>>>>> 0a0618754858e04156d920fab4cadae72ac24eed
