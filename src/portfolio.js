@@ -297,6 +297,19 @@ const certificationSection = {
           url: "/AWS_CLOUD_FOUNDATIONS.pdf"
         }
       ]
+    },
+    {
+      title: "Full Stack Web Application Development with Node.js",
+      subtitle:
+        "Completed the Specialization Course in Full Stack Web Application Development with Node.js by Vishnu Institute of Technology & Codinza (StudyOwl) during January 2025.",
+      image: require("./assets/images/fullStackNodeCertificate.png"),
+      imageAlt: "Full Stack Web Application Development with Node.js Certificate",
+      footerLink: [
+        {
+          name: "View Certificate",
+          url: "/fullStackNodeCertificate.png"
+        }
+      ]
     }
   ],
   display: true // Set false to hide this section, defaults to true
